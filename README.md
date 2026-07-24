@@ -2,7 +2,7 @@
 
 Personal portfolio site 
 
-🔗 **Live site:** [srinjoydas0511.github.io/portfolio]((https://sdjoy0511.github.io/portfolio/)(https://portfolio-srinjoy.onrender.com)) *(update this link once GitHub Pages is live)*
+🔗 **Live site:** [srinjoydas0511.github.io/portfolio][((https://sdjoy0511.github.io/portfolio/)(https://portfolio-srinjoy.onrender.com))](https://portfolio-srinjoy.onrender.com) *(update this link once GitHub Pages is live)*
 
 
 ## About
